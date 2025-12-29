@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+swagger-ui-py
+asyncio
+httpx
