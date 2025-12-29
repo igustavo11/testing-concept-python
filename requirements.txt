@@ -4,3 +4,5 @@ pydantic
 swagger-ui-py
 asyncio
 httpx
+pytest
+pytest-asyncio

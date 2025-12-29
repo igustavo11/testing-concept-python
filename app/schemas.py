@@ -5,7 +5,6 @@ from pydantic import BaseModel
 
 
 class Item(BaseModel):
-    id: UUID
     name: str
     description: Optional[str] = None
     price: float
@@ -14,7 +13,7 @@ class Item(BaseModel):
 class ItemCreate(Item):
     pass
 
-    class Config:
+    class ConfigDict:
         from_attributes = True
 
 
@@ -35,5 +34,5 @@ class ItemList(BaseModel):
 class ItemResponse(Item):
     id: UUID
 
-    class Config:
+    class ConfigDict:
         from_attributes = True
